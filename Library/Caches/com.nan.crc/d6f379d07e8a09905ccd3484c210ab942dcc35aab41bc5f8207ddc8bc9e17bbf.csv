@@ -1,5 +1,4 @@
 Package,Name,Version,Architecture
-cn.llld.biaoji,截图标记-rootless,1.3,iphoneos-arm64e
 cn.zqbb.3dtouch.inject.roothide,白名单注入之长按图标 (RootHide),2.1,iphoneos-arm64e
 cn.zqbb.appdata,Hello AppData,1.5.0-5,iphoneos-arm64e
 cn.zqbb.ccatop.whitelist,CocoaTop64 (Whitelist),2.3.3-5,iphoneos-arm64e
