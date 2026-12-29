@@ -91,6 +91,10 @@
         "icon": "https://invalidunit.github.io/bark_icons/procursus/procursus@3x.png",
         "title": "来自 crc - Procursus - iOS14 已变更"
       }
+    },
+    {
+      "enable": 1,
+      "url": "https://repo.px86.dev/"
     }
   ]
 }
